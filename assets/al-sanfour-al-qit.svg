@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="السنفور القط — anatomical plate">
+  <title>السنفور القط (Sanfourus caeruleus)</title>
+  <desc>Original reconstructed anatomical plate. Credibility: فرضیه دانشنامه — بازسازی تصویری.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a90d9"/><stop offset="1" stop-color="#2a5f9e"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.85">
+      <stop offset="0.62" stop-color="#f7f1e3"/><stop offset="1" stop-color="#e9dcc0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="1000" fill="url(#vig)"/>
+  <rect x="22" y="22" width="756" height="956" fill="none" stroke="#2b2118" stroke-width="3.5"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#2b2118" stroke-width="1.2"/>
+  <g fill="#2b2118" opacity="0.55"><circle cx="52" cy="52" r="3"/><circle cx="748" cy="52" r="3"/><circle cx="52" cy="948" r="3"/><circle cx="748" cy="948" r="3"/></g>
+  <text x="70" y="78" font-family="Georgia, serif" font-size="20" letter-spacing="2" fill="#2b2118">PLATE XIII</text>
+  <text x="730" y="78" text-anchor="end" font-family="Georgia, serif" font-size="20" letter-spacing="2" fill="#2b2118">لوح XIII</text>
+  <text x="400" y="92" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="52" font-weight="bold" fill="#2b2118">السنفور القط</text>
+  <text x="400" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-style="italic" fill="#5a4632">Sanfourus caeruleus sp. fict.</text>
+  <line x1="250" y1="145" x2="550" y2="145" stroke="#2b2118" stroke-width="1.4"/>
+  <polygon points="400,138 408,145 400,152 392,145" fill="#2b2118"/>
+  
+  <ellipse cx="400" cy="878" rx="235" ry="26" fill="#d8c8a4" opacity="0.75"/>
+  <path d="M185 878 Q400 858 615 878" fill="none" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="6 6" opacity="0.6"/>
+  
+<path d="M495 680 Q600 660 590 560 Q585 505 535 520 Q575 565 520 610 Q495 635 480 640Z" fill="#2a5f9e" stroke="#2b2118" stroke-width="5"/>
+<circle cx="545" cy="525" r="22" fill="#7ab5e8" stroke="#2b2118" stroke-width="4"/>
+<ellipse cx="330" cy="855" rx="62" ry="20" fill="#ffffff" stroke="#2b2118" stroke-width="5"/><ellipse cx="470" cy="855" rx="62" ry="20" fill="#ffffff" stroke="#2b2118" stroke-width="5"/>
+<path d="M345 720 L335 840 L395 840 L398 735Z" fill="#ffffff" stroke="#2b2118" stroke-width="5"/><path d="M455 720 L465 840 L405 840 L402 735Z" fill="#ffffff" stroke="#2b2118" stroke-width="5"/>
+<ellipse cx="400" cy="630" rx="125" ry="140" fill="url(#g)" stroke="#2b2118" stroke-width="6"/>
+<ellipse cx="400" cy="670" rx="72" ry="92" fill="#cfe8fb" stroke="#2b2118" stroke-width="3"/>
+<path d="M290 580 Q205 615 200 695 Q200 735 240 730 Q275 725 285 655Z" fill="url(#g)" stroke="#2b2118" stroke-width="5"/>
+<path d="M510 580 Q595 615 600 695 Q600 735 560 730 Q525 725 515 655Z" fill="url(#g)" stroke="#2b2118" stroke-width="5"/>
+<circle cx="228" cy="722" r="32" fill="#7ab5e8" stroke="#2b2118" stroke-width="5"/><circle cx="572" cy="722" r="32" fill="#7ab5e8" stroke="#2b2118" stroke-width="5"/>
+<path d="M210 710 L205 735 M228 715 L228 742 M246 710 L252 735 M554 710 L548 735 M572 715 L572 742 M590 710 L595 735" stroke="#2b2118" stroke-width="3"/>
+<circle cx="400" cy="420" r="118" fill="url(#g)" stroke="#2b2118" stroke-width="6"/>
+<polygon points="310,345 285,235 380,300" fill="#4a90d9" stroke="#2b2118" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="490,345 515,235 420,300" fill="#4a90d9" stroke="#2b2118" stroke-width="5" stroke-linejoin="round"/>
+<polygon points="318,325 305,265 355,300" fill="#f2a8c0"/><polygon points="482,325 495,265 445,300" fill="#f2a8c0"/>
+<path d="M300 360 Q310 250 400 240 Q500 250 505 340 Q545 300 520 255 Q470 300 430 285 Q400 315 355 300 Q315 320 300 360Z" fill="#ffffff" stroke="#2b2118" stroke-width="5" stroke-linejoin="round"/>
+<ellipse cx="400" cy="475" rx="68" ry="48" fill="#cfe8fb" stroke="#2b2118" stroke-width="3"/>
+<circle cx="355" cy="425" r="17" fill="#123a52"/><circle cx="445" cy="425" r="17" fill="#123a52"/><circle cx="361" cy="419" r="6" fill="#fff"/><circle cx="451" cy="419" r="6" fill="#fff"/>
+<polygon points="388,462 412,462 400,478" fill="#e87a9a" stroke="#2b2118" stroke-width="3" stroke-linejoin="round"/>
+<path d="M400 478 Q400 495 378 498 M400 478 Q400 495 422 498" fill="none" stroke="#2b2118" stroke-width="4"/>
+<g stroke="#2b2118" stroke-width="3" stroke-linecap="round"><path d="M330 470 L255 455"/><path d="M332 488 L260 492"/><path d="M470 470 L545 455"/><path d="M468 488 L540 492"/></g>
+<circle cx="318" cy="468" r="18" fill="#f2a8c0" opacity=".7"/><circle cx="482" cy="468" r="18" fill="#f2a8c0" opacity=".7"/>
+
+  
+  <line x1="185" y1="270" x2="305" y2="270" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="305" cy="270" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="251" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="277" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">گوش گربه‌ای</text>
+  <line x1="615" y1="270" x2="400" y2="270" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="400" cy="270" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="251" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="277" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">کلاه سفید</text>
+  <line x1="185" y1="425" x2="355" y2="425" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="355" cy="425" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="406" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="432" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">چشم درشت</text>
+  <line x1="615" y1="470" x2="400" y2="470" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="400" cy="470" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="451" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="477" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">پوزه و سبیل</text>
+  <line x1="185" y1="722" x2="228" y2="722" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="228" cy="722" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="703" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="729" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">پنجه</text>
+  <line x1="615" y1="560" x2="560" y2="560" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="560" cy="560" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="541" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="567" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">دم گربه‌ای</text>
+  <g font-family="Georgia, serif" font-size="15" fill="#2b2118">
+    <line x1="70" y1="918" x2="270" y2="918" stroke="#2b2118" stroke-width="3"/>
+    <line x1="70" y1="908" x2="70" y2="928" stroke="#2b2118" stroke-width="3"/>
+    <line x1="170" y1="910" x2="170" y2="926" stroke="#2b2118" stroke-width="2.5"/>
+    <line x1="270" y1="908" x2="270" y2="928" stroke="#2b2118" stroke-width="3"/>
+    <rect x="70" y="912" width="100" height="6" fill="#2b2118"/><rect x="170" y="912" width="100" height="6" fill="#f7f1e3" stroke="#2b2118"/>
+    <text x="70" y="948" text-anchor="middle">0</text><text x="170" y="948" text-anchor="middle">50</text><text x="270" y="948" text-anchor="middle">100 cm</text>
+  </g>
+  <text x="505" y="912" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="17" fill="#5a4632">زیستگاه فرضی: دهکده‌های قارچی و بام‌های آفتابی</text>
+  <rect x="330" y="928" width="400" height="36" rx="18" fill="#2b2118"/>
+  <text x="530" y="952" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="18" fill="#f7f1e3">[فرضیه دانشنامه — بازسازی تصویری]</text>
+</svg>

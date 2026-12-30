@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="الجعبوق — anatomical plate">
+  <title>الجعبوق (Jabouqus marsupialis)</title>
+  <desc>Original reconstructed anatomical plate. Credibility: فرضیه دانشنامه — بازسازی تصویری.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a9a4e"/><stop offset="1" stop-color="#4a6428"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.85">
+      <stop offset="0.62" stop-color="#f7f1e3"/><stop offset="1" stop-color="#e9dcc0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="1000" fill="url(#vig)"/>
+  <rect x="22" y="22" width="756" height="956" fill="none" stroke="#2b2118" stroke-width="3.5"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#2b2118" stroke-width="1.2"/>
+  <g fill="#2b2118" opacity="0.55"><circle cx="52" cy="52" r="3"/><circle cx="748" cy="52" r="3"/><circle cx="52" cy="948" r="3"/><circle cx="748" cy="948" r="3"/></g>
+  <text x="70" y="78" font-family="Georgia, serif" font-size="20" letter-spacing="2" fill="#2b2118">PLATE V</text>
+  <text x="730" y="78" text-anchor="end" font-family="Georgia, serif" font-size="20" letter-spacing="2" fill="#2b2118">لوح V</text>
+  <text x="400" y="92" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="52" font-weight="bold" fill="#2b2118">الجعبوق</text>
+  <text x="400" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-style="italic" fill="#5a4632">Jabouqus marsupialis sp. fict.</text>
+  <line x1="250" y1="145" x2="550" y2="145" stroke="#2b2118" stroke-width="1.4"/>
+  <polygon points="400,138 408,145 400,152 392,145" fill="#2b2118"/>
+  
+  <g transform="rotate(-9 400 170)">
+    <rect x="245" y="145" width="310" height="48" rx="8" fill="none" stroke="#a83226" stroke-width="3.5"/>
+    <text x="400" y="177" text-anchor="middle" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="21" font-weight="bold" fill="#a83226">بدون سند مستقیم — UNATTESTED</text>
+  </g>
+  <ellipse cx="400" cy="878" rx="235" ry="26" fill="#d8c8a4" opacity="0.75"/>
+  <path d="M185 878 Q400 858 615 878" fill="none" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="6 6" opacity="0.6"/>
+  
+<path d="M215 760 Q150 800 165 845 Q230 860 285 825 L300 770Z" fill="#5c7a38" stroke="#2b2118" stroke-width="5"/>
+<path d="M585 760 Q650 800 635 845 Q570 860 515 825 L500 770Z" fill="#5c7a38" stroke="#2b2118" stroke-width="5"/>
+<g fill="#d9c46a" stroke="#2b2118" stroke-width="3"><ellipse cx="185" cy="850" rx="24" ry="13"/><ellipse cx="235" cy="858" rx="24" ry="13"/><ellipse cx="565" cy="858" rx="24" ry="13"/><ellipse cx="615" cy="850" rx="24" ry="13"/></g>
+<ellipse cx="400" cy="620" rx="225" ry="195" fill="url(#g)" stroke="#2b2118" stroke-width="6"/>
+<ellipse cx="400" cy="700" rx="140" ry="105" fill="#d9d9a8" stroke="#2b2118" stroke-width="3"/>
+<path d="M200 620 Q145 680 175 750 Q200 780 235 740 L235 650Z" fill="url(#g)" stroke="#2b2118" stroke-width="5"/>
+<path d="M600 620 Q655 680 625 750 Q600 780 565 740 L565 650Z" fill="url(#g)" stroke="#2b2118" stroke-width="5"/>
+<circle cx="200" cy="755" r="30" fill="#8ab05c" stroke="#2b2118" stroke-width="4"/><circle cx="600" cy="755" r="30" fill="#8ab05c" stroke="#2b2118" stroke-width="4"/>
+<ellipse cx="400" cy="560" rx="115" ry="88" fill="#e8e4b8" stroke="#2b2118" stroke-width="5"/>
+<path d="M320 520 Q400 555 480 520 M330 585 Q400 615 470 585" fill="none" stroke="#a8a878" stroke-width="4"/>
+<path d="M255 475 Q400 530 545 475" fill="none" stroke="#2b2118" stroke-width="7" stroke-linecap="round"/>
+<path d="M330 340 L320 430 M470 340 L480 430" stroke="#4a6428" stroke-width="34" stroke-linecap="round"/>
+<circle cx="325" cy="325" r="52" fill="#e8e4b8" stroke="#2b2118" stroke-width="6"/><circle cx="475" cy="325" r="52" fill="#e8e4b8" stroke="#2b2118" stroke-width="6"/>
+<circle cx="325" cy="325" r="26" fill="#d9a441" stroke="#2b2118" stroke-width="4"/><circle cx="475" cy="325" r="26" fill="#d9a441" stroke="#2b2118" stroke-width="4"/>
+<ellipse cx="325" cy="325" rx="9" ry="20" fill="#2b2118"/><ellipse cx="475" cy="325" rx="9" ry="20" fill="#2b2118"/>
+<g fill="#4a6428" opacity=".8"><circle cx="255" cy="545" r="16"/><circle cx="545" cy="540" r="18"/><circle cx="295" cy="660" r="13"/><circle cx="515" cy="670" r="14"/><circle cx="400" cy="455" r="11"/><circle cx="235" cy="625" r="11"/></g>
+<circle cx="365" cy="462" r="7" fill="#2b2118"/><circle cx="435" cy="462" r="7" fill="#2b2118"/>
+
+  
+  <line x1="185" y1="325" x2="325" y2="325" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="325" cy="325" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="306" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="332" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">چشم برجسته</text>
+  <line x1="615" y1="560" x2="400" y2="560" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="400" cy="560" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="541" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="567" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">کیسهٔ گلو</text>
+  <line x1="185" y1="545" x2="255" y2="545" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="255" cy="545" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="526" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="552" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">زگیل پوستی</text>
+  <line x1="615" y1="700" x2="400" y2="700" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="400" cy="700" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="681" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="707" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">شکم پهن</text>
+  <line x1="185" y1="755" x2="200" y2="755" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="200" cy="755" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="736" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="762" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">دست کوتاه</text>
+  <line x1="615" y1="830" x2="615" y2="850" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="615" cy="850" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="811" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="837" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">پای پرده‌دار</text>
+  <g font-family="Georgia, serif" font-size="15" fill="#2b2118">
+    <line x1="70" y1="918" x2="270" y2="918" stroke="#2b2118" stroke-width="3"/>
+    <line x1="70" y1="908" x2="70" y2="928" stroke="#2b2118" stroke-width="3"/>
+    <line x1="170" y1="910" x2="170" y2="926" stroke="#2b2118" stroke-width="2.5"/>
+    <line x1="270" y1="908" x2="270" y2="928" stroke="#2b2118" stroke-width="3"/>
+    <rect x="70" y="912" width="100" height="6" fill="#2b2118"/><rect x="170" y="912" width="100" height="6" fill="#f7f1e3" stroke="#2b2118"/>
+    <text x="70" y="948" text-anchor="middle">0</text><text x="170" y="948" text-anchor="middle">50</text><text x="270" y="948" text-anchor="middle">100 cm</text>
+  </g>
+  <text x="505" y="912" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="17" fill="#5a4632">الهام از عامیانهٔ مراکشی — زیستگاه فرضی: برکه‌های کم‌عمق</text>
+  <rect x="330" y="928" width="400" height="36" rx="18" fill="#2b2118"/>
+  <text x="530" y="952" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="18" fill="#f7f1e3">[فرضیه دانشنامه — بازسازی تصویری]</text>
+</svg>

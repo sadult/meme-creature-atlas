@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000" role="img" aria-label="العاعاعوط — anatomical plate">
+  <title>العاعاعوط (Aaautus infernalis)</title>
+  <desc>Original reconstructed anatomical plate. Credibility: فرضیه دانشنامه — بازسازی تصویری.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c1441e"/><stop offset="1" stop-color="#7a1f0e"/>
+    </linearGradient>
+    <radialGradient id="vig" cx="0.5" cy="0.45" r="0.85">
+      <stop offset="0.62" stop-color="#f7f1e3"/><stop offset="1" stop-color="#e9dcc0"/>
+    </radialGradient>
+  </defs>
+  <rect x="0" y="0" width="800" height="1000" fill="url(#vig)"/>
+  <rect x="22" y="22" width="756" height="956" fill="none" stroke="#2b2118" stroke-width="3.5"/>
+  <rect x="36" y="36" width="728" height="928" fill="none" stroke="#2b2118" stroke-width="1.2"/>
+  <g fill="#2b2118" opacity="0.55"><circle cx="52" cy="52" r="3"/><circle cx="748" cy="52" r="3"/><circle cx="52" cy="948" r="3"/><circle cx="748" cy="948" r="3"/></g>
+  <text x="70" y="78" font-family="Georgia, serif" font-size="20" letter-spacing="2" fill="#2b2118">PLATE I</text>
+  <text x="730" y="78" text-anchor="end" font-family="Georgia, serif" font-size="20" letter-spacing="2" fill="#2b2118">لوح I</text>
+  <text x="400" y="92" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="52" font-weight="bold" fill="#2b2118">العاعاعوط</text>
+  <text x="400" y="128" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-style="italic" fill="#5a4632">Aaautus infernalis sp. fict.</text>
+  <line x1="250" y1="145" x2="550" y2="145" stroke="#2b2118" stroke-width="1.4"/>
+  <polygon points="400,138 408,145 400,152 392,145" fill="#2b2118"/>
+  
+  <ellipse cx="400" cy="878" rx="235" ry="26" fill="#d8c8a4" opacity="0.75"/>
+  <path d="M185 878 Q400 858 615 878" fill="none" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="6 6" opacity="0.6"/>
+  
+<path d="M470 640 Q590 660 575 760 Q565 820 500 800 Q560 760 520 700 Q500 665 455 670 Z" fill="#8a2a12" stroke="#2b2118" stroke-width="5"/>
+<polygon points="575,760 620,720 600,785 640,770 585,825" fill="#ff7a1a" stroke="#2b2118" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="585,775 612,752 600,792" fill="#ffd23a"/>
+<path d="M300 470 Q285 650 330 760 L470 760 Q515 650 500 470 Q500 390 400 385 Q300 390 300 470Z" fill="url(#g)" stroke="#2b2118" stroke-width="6"/>
+<ellipse cx="400" cy="620" rx="78" ry="105" fill="#e88a4a" stroke="#2b2118" stroke-width="4"/>
+<path d="M330 600 Q400 625 470 600 M335 660 Q400 685 465 660 M345 715 Q400 735 455 715" fill="none" stroke="#8a2a12" stroke-width="4"/>
+<path d="M305 500 Q210 540 195 650 Q190 700 235 705 Q275 705 285 640 L300 560Z" fill="url(#g)" stroke="#2b2118" stroke-width="6"/>
+<path d="M495 500 Q590 540 605 650 Q610 700 565 705 Q525 705 515 640 L500 560Z" fill="url(#g)" stroke="#2b2118" stroke-width="6"/>
+<circle cx="222" cy="695" r="34" fill="#a83a18" stroke="#2b2118" stroke-width="5"/><circle cx="578" cy="695" r="34" fill="#a83a18" stroke="#2b2118" stroke-width="5"/>
+<polygon points="195,715 175,760 210,730" fill="#f3e2c2" stroke="#2b2118" stroke-width="3"/><polygon points="222,725 215,772 240,730" fill="#f3e2c2" stroke="#2b2118" stroke-width="3"/><polygon points="250,718 262,762 272,712" fill="#f3e2c2" stroke="#2b2118" stroke-width="3"/>
+<polygon points="605,715 625,760 590,730" fill="#f3e2c2" stroke="#2b2118" stroke-width="3"/><polygon points="578,725 585,772 560,730" fill="#f3e2c2" stroke="#2b2118" stroke-width="3"/><polygon points="550,718 538,762 528,712" fill="#f3e2c2" stroke="#2b2118" stroke-width="3"/>
+<path d="M335 755 L325 835 L385 835 L390 765Z" fill="#8a2a12" stroke="#2b2118" stroke-width="5"/><path d="M465 755 L475 835 L415 835 L410 765Z" fill="#8a2a12" stroke="#2b2118" stroke-width="5"/>
+<polygon points="320,835 300,865 345,850 355,868 380,845 395,835" fill="#5c1808" stroke="#2b2118" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="480,835 500,865 455,850 445,868 420,845 405,835" fill="#5c1808" stroke="#2b2118" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="400" cy="345" r="88" fill="url(#g)" stroke="#2b2118" stroke-width="6"/>
+<path d="M330 290 Q250 250 235 150 Q285 205 345 225 Q320 260 330 290Z" fill="#e8d9b8" stroke="#2b2118" stroke-width="5" stroke-linejoin="round"/>
+<path d="M470 290 Q550 250 565 150 Q515 205 455 225 Q480 260 470 290Z" fill="#e8d9b8" stroke="#2b2118" stroke-width="5" stroke-linejoin="round"/>
+<path d="M270 205 Q300 225 330 235 M530 205 Q500 225 470 235" fill="none" stroke="#9a7d4f" stroke-width="4"/>
+<polygon points="340,275 365,180 395,250 420,165 445,250 470,195 465,285 400,260" fill="#ff7a1a" stroke="#2b2118" stroke-width="4" stroke-linejoin="round"/>
+<polygon points="375,260 400,205 425,260" fill="#ffd23a"/>
+<path d="M330 330 L380 345 M470 330 L420 345" stroke="#2b2118" stroke-width="9" stroke-linecap="round"/>
+<circle cx="358" cy="358" r="13" fill="#ffd23a" stroke="#2b2118" stroke-width="4"/><circle cx="442" cy="358" r="13" fill="#ffd23a" stroke="#2b2118" stroke-width="4"/>
+<circle cx="358" cy="358" r="5" fill="#2b2118"/><circle cx="442" cy="358" r="5" fill="#2b2118"/>
+<path d="M385 385 Q400 375 415 385" fill="none" stroke="#2b2118" stroke-width="4"/>
+<path d="M340 405 Q400 445 460 405 Q445 465 400 468 Q355 465 340 405Z" fill="#4a1005" stroke="#2b2118" stroke-width="5"/>
+<polygon points="355,412 368,412 361,442" fill="#fff3d6"/><polygon points="432,412 445,412 438,442" fill="#fff3d6"/>
+<polygon points="380,458 392,458 386,435" fill="#fff3d6"/><polygon points="408,458 420,458 414,435" fill="#fff3d6"/>
+<g fill="#ffd23a" opacity=".9"><circle cx="320" cy="520" r="7"/><circle cx="480" cy="540" r="6"/><circle cx="345" cy="470" r="5"/><circle cx="455" cy="465" r="5"/><circle cx="255" cy="600" r="6"/><circle cx="545" cy="600" r="6"/></g>
+
+  
+  <line x1="185" y1="185" x2="255" y2="185" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="255" cy="185" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="166" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="192" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">شاخ خمیده</text>
+  <line x1="185" y1="358" x2="358" y2="358" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="358" cy="358" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="339" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="365" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">چشم گدازه‌ای</text>
+  <line x1="185" y1="710" x2="222" y2="710" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="222" cy="710" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="46" y="691" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="118" y="717" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">چنگال</text>
+  <line x1="615" y1="540" x2="480" y2="540" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="480" cy="540" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="521" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="547" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">پوست اخگری</text>
+  <line x1="615" y1="770" x2="590" y2="770" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="590" cy="770" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="751" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="777" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">دم شعله‌ور</text>
+  <line x1="615" y1="620" x2="400" y2="620" stroke="#2b2118" stroke-width="1.6" stroke-dasharray="2 3"/>
+  <circle cx="400" cy="620" r="5" fill="#f7f1e3" stroke="#2b2118" stroke-width="2.5"/>
+  <rect x="610" y="601" width="144" height="38" rx="9" fill="#fffaf0" stroke="#2b2118" stroke-width="1.6"/>
+  <text x="682" y="627" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="19" fill="#2b2118">شکم زرهی</text>
+  <g font-family="Georgia, serif" font-size="15" fill="#2b2118">
+    <line x1="70" y1="918" x2="270" y2="918" stroke="#2b2118" stroke-width="3"/>
+    <line x1="70" y1="908" x2="70" y2="928" stroke="#2b2118" stroke-width="3"/>
+    <line x1="170" y1="910" x2="170" y2="926" stroke="#2b2118" stroke-width="2.5"/>
+    <line x1="270" y1="908" x2="270" y2="928" stroke="#2b2118" stroke-width="3"/>
+    <rect x="70" y="912" width="100" height="6" fill="#2b2118"/><rect x="170" y="912" width="100" height="6" fill="#f7f1e3" stroke="#2b2118"/>
+    <text x="70" y="948" text-anchor="middle">0</text><text x="170" y="948" text-anchor="middle">50</text><text x="270" y="948" text-anchor="middle">100 cm</text>
+  </g>
+  <text x="505" y="912" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="17" fill="#5a4632">زیستگاه فرضی: دامنه‌های آتشفشانی و غارهای گدازه‌ای</text>
+  <rect x="330" y="928" width="400" height="36" rx="18" fill="#2b2118"/>
+  <text x="530" y="952" text-anchor="middle" direction="rtl" font-family="'Noto Naskh Arabic', Tahoma, sans-serif" font-size="18" fill="#f7f1e3">[فرضیه دانشنامه — بازسازی تصویری]</text>
+</svg>
