@@ -1,0 +1,97 @@
+{
+  "note": "Fictional taxonomy invented for this atlas [فرضیه دانشنامه]",
+  "phylum": "Memezoa",
+  "creatures": [
+    {
+      "slug": "al-aaaut",
+      "name": "العاعاعوط",
+      "latin": "Aaautus infernalis",
+      "evidence_status": "[مستند]",
+      "taxonomy": "شاخه میم‌زیان ← رده دیوزیان ← تیره شاخ‌داران آتشین ← سرده Aaautus"
+    },
+    {
+      "slug": "al-hafoozliq",
+      "name": "الحافوزليق",
+      "latin": "Hafuzliqus viridis",
+      "evidence_status": "[مستند]",
+      "taxonomy": "شاخه میم‌زیان ← رده گابلین‌سانان ← تیره گوش‌تیزان ← سرده Hafuzliqus"
+    },
+    {
+      "slug": "al-sakartah",
+      "name": "السكرتح",
+      "latin": "Sakartahus patriarchalis",
+      "evidence_status": "[مستند: فقط نام]",
+      "taxonomy": "شاخه میم‌زیان ← رده دیوزیان ← تیره پدرسالاران ← سرده Sakartahus"
+    },
+    {
+      "slug": "al-shamqamq",
+      "name": "الشمقمق",
+      "latin": "Shamqmaqus delphinicephalus",
+      "evidence_status": "[مستند + لور هواداری]",
+      "taxonomy": "شاخه میم‌زیان ← رده آبزی‌ریختان ← تیره دلفین‌صورتان ← سرده Shamqmaqus"
+    },
+    {
+      "slug": "al-jaabouq",
+      "name": "الجعبوق",
+      "latin": "Jabouqus marsupialis",
+      "evidence_status": "[هواداری کم‌شاهد]",
+      "taxonomy": "شاخه میم‌زیان ← رده گردتنان ← تیره کیسه‌گلویان ← سرده Jabouqus"
+    },
+    {
+      "slug": "al-zarboutan",
+      "name": "الزربوطان",
+      "latin": "Zarboutanus rotator",
+      "evidence_status": "[صورت دقیق بی‌شاهد؛ شاهد: الزريوطان هواداری]",
+      "taxonomy": "شاخه میم‌زیان ← رده گردتنان ← تیره فرفره‌تنان ← سرده Zarboutanus"
+    },
+    {
+      "slug": "al-haslas",
+      "name": "الهصلاص",
+      "latin": "Haslasus vitreus",
+      "evidence_status": "[صورت دقیق بی‌شاهد؛ شاهد: الهلاص هواداری]",
+      "taxonomy": "شاخه میم‌زیان ← رده آبزی‌ریختان ← تیره شیشه‌مارماهیان ← سرده Haslasus"
+    },
+    {
+      "slug": "al-hankalis",
+      "name": "الحنكليس",
+      "latin": "Hankalisus barbatus",
+      "evidence_status": "[مستند]",
+      "taxonomy": "شاخه میم‌زیان ← رده آبزی‌ریختان ← تیره سبیل‌داران ← سرده Hankalisus"
+    },
+    {
+      "slug": "al-daksh",
+      "name": "الدكش",
+      "latin": "Dakshus robustus",
+      "evidence_status": "[هواداری/پارودی AI تک‌شاهد]",
+      "taxonomy": "شاخه میم‌زیان ← رده گابلین‌سانان ← تیره پشمالویان ← سرده Dakshus"
+    },
+    {
+      "slug": "baba-zaliq",
+      "name": "بابا زليق",
+      "latin": "Babazliqus ancestralis",
+      "evidence_status": "[هواداری/پارودی AI تک‌شاهد]",
+      "taxonomy": "شاخه میم‌زیان ← رده گابلین‌سانان ← تیره نیاکان ← سرده Babazliqus"
+    },
+    {
+      "slug": "hamboula",
+      "name": "حمبوله",
+      "latin": "Hambolus togatus",
+      "evidence_status": "[مستند + میم عمومی پیشین]",
+      "taxonomy": "شاخه میم‌زیان ← رده گردتنان ← تیره گربه‌تنان ← سرده Hambolus"
+    },
+    {
+      "slug": "al-sabaatoun",
+      "name": "السبعاتون",
+      "latin": "Sabaatunus septemmembris",
+      "evidence_status": "[مستند تک‌شاهد: فقط نام]",
+      "taxonomy": "شاخه میم‌زیان ← رده چنداندامان ← تیره هفت‌اندامان ← سرده Sabaatunus"
+    },
+    {
+      "slug": "al-sanfour-al-qit",
+      "name": "السنفور القط",
+      "latin": "Sanfourus caeruleus",
+      "evidence_status": "[مستند + میم جهانی پیشین]",
+      "taxonomy": "شاخه میم‌زیان ← رده گردتنان ← تیره گربه‌تنان ← سرده Sanfourus"
+    }
+  ]
+}
