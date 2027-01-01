@@ -26,8 +26,8 @@
 | 3 | [](creatures/al-sakartah.md) | *Sakartahus patriarchalis* | دیوزیان (Daemonotheria) | تصویر دارد |
 | 4 | [](creatures/al-shamqamq.md) | *Shamqmaqus delphinicephalus* | آبزی‌ریختان (Aquimorpha) | تصویر دارد |
 | 5 | [](creatures/al-jaabouq.md) | *Jabouqus marsupialis* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
-| 6 | [](creatures/al-zarboutan.md) | *Zarboutanus rotator* | گردتنان (Rotundotheria) | تصویر ثبت نشده |
-| 7 | [](creatures/al-haslas.md) | *Haslasus vitreus* | آبزی‌ریختان (Aquimorpha) | تصویر ثبت نشده |
+| 6 | [](creatures/al-zarboutan.md) | *Zarboutanus rotator* | گردتنان (Rotundotheria) | تصویر دارد |
+| 7 | [](creatures/al-haslas.md) | *Haslasus vitreus* | آبزی‌ریختان (Aquimorpha) | تصویر دارد |
 | 8 | [](creatures/al-hankalis.md) | *Hankalisus barbatus* | آبزی‌ریختان (Aquimorpha) | تصویر دارد |
 | 9 | [](creatures/al-daksh.md) | *Dakshus robustus* | گابلین‌سانان (Gobliniformes) | تصویر دارد |
 | 10 | [](creatures/baba-zaliq.md) | *Babazliqus ancestralis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
@@ -67,7 +67,7 @@
 | 44 | [](creatures/steve-zliq.md) | *Stevus zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
 | 45 | [](creatures/zaafour-al-azim.md) | *Zaafourus magnus* | دیوزیان (Daemonotheria) | تصویر دارد |
 | 46 | [](creatures/larry.md) | *Larryus malignus* | پستاندارسانان (Mammalimorpha) | تصویر دارد |
-| 47 | [](creatures/abu-al-zoul.md) | *Abuzulus vagus* | انسان‌ریختان (Hominimorpha) | تصویر ثبت نشده |
-| 48 | [](creatures/al-abkhanous.md) | *Abkhnusus ignotus* | گردتنان (Rotundotheria) | تصویر ثبت نشده |
+| 47 | [](creatures/abu-al-zoul.md) | *Abuzulus vagus* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 48 | [](creatures/al-abkhanous.md) | *Abkhnusus ignotus* | گردتنان (Rotundotheria) | تصویر دارد |
 | 49 | [](creatures/sponge-zliq.md) | *Spongezliqus porosus* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
 | 50 | [](creatures/al-zalaliqa.md) | *Zalaliqae tribales* | گابلین‌سانان (Gobliniformes) | تصویر دارد |

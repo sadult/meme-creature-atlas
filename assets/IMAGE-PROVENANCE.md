@@ -7,8 +7,8 @@
 | فایل | موجود | منبع |
 |---|---|---|
 | `real-abbas-di-watterson.jpg` | عباس دي واترسون | [بطولة الرحمة الكونية - الدور الأول، A9YLE](https://www.youtube.com/watch?v=PLnoEcLRjN0) |
-| `real-abu-hasiba.jpg` | أبو حسيبة | [بطولة الرحمة الكونية - الدور الأول، A9YLE](https://www.youtube.com/watch?v=PLnoEcLRjN0) |
-| `real-abu-shawqi.jpg` | أبو شوقي | [بندريتا الرحمة ضد أبو شوقي، A9YLE](https://www.youtube.com/watch?v=UT2WKTfO7Sk) |
+| `real-abu-hasiba.svg` | أبو حسيبة | [بطولة الرحمة الكونية - الدور الأول، A9YLE](https://www.youtube.com/watch?v=PLnoEcLRjN0) |
+| `real-abu-shawqi.svg` | أبو شوقي | [بندريتا الرحمة ضد أبو شوقي، A9YLE](https://www.youtube.com/watch?v=UT2WKTfO7Sk) |
 | `real-al-aaaut.jpg` | العاعاعوط | [بطولة الرحمة الكونية - الدور الأول، A9YLE](https://www.youtube.com/watch?v=PLnoEcLRjN0) |
 | `real-al-arnab-al-mughraz.jpg` | الأرنب المغرز | [بطولة الرحمة الكونية - الدور الأول، A9YLE](https://www.youtube.com/watch?v=PLnoEcLRjN0) |
 | `real-al-asfour-andabdan.jpg` | العصفور اندبندن | [بطولة الرحمة الكونية - الدور الأول، A9YLE](https://www.youtube.com/watch?v=PLnoEcLRjN0) |
@@ -74,3 +74,14 @@
 - `real-al-zalaliqa.jpg` — [پارودی AI/هواداری] فریم ریل پارودی دیوار یخی؛ گابلین چشم‌سرخ قبیله الزلاليقة (زیرنویس: الزلالقة) بر فراز سپاه نیزه‌دار. اثر A9YLE نیست. منبع: https://www.instagram.com/reel/DJ1ee1wJSW1/ — دسترسی 2026-12-30؛ حقوق متعلق به سازنده اصلی، استفاده پژوهشی/شناسایی با ذکر منبع.
 - `real-al-daksh.jpg` — [پارودی AI/هواداری، مبهم] فریم لحظه نام «الدوكش» در ریل پارودی دیوار یخی؛ اما تصویر همان اوگر سبز سبیل‌دار است که لحظاتی پیش الحنكليس نامیده شد و برش تصویری جداگانه‌ای برای الدكش در ریل نیست. هویت تصویری او نامشخص می‌ماند. منبع: https://www.instagram.com/reel/DJ1ee1wJSW1/ — دسترسی 2026-12-30؛ حقوق متعلق به سازنده اصلی، استفاده پژوهشی/شناسایی با ذکر منبع.
 - الزربوطان، الهصلاص، أبو الزول، الأبخنوس: در شکار نسخه سوم (جاروی کامل کاتالوگ A9YLE و همه مسیرهای جست‌وجو) تصویر واقعی یافت نشد؛ لوح‌های placeholder می‌مانند.
+
+## تصاویر ارسالی کاربر (2027-01-02)
+
+فایل‌های `user-*.svg` (تصویر JPEG جاسازی‌شده) را کاربر در قالب `meme.zip` فرستاد؛ هر یازده تصویر با چشم بررسی شد و هویت موجود در چندتای آن‌ها با نام نوشته‌شده روی خود تصویر تأیید شد. حقوق تصاویر متعلق به سازندگان اصلی است.
+
+| فایل | موجود | منبع |
+|---|---|---|
+| `user-abu-al-zoul-1.svg`, `user-abu-al-zoul-2.svg` | أبو الزول | ارسالی کاربر |
+| `user-al-abkhanous-1.svg` تا `user-al-abkhanous-4.svg` | الأبخنوس | ارسالی کاربر |
+| `user-al-zarboutan-1.svg`, `user-al-zarboutan-2.svg` | الزربوطان | ارسالی کاربر |
+| `user-al-haslas-1.svg` تا `user-al-haslas-3.svg` | الهصلاص | ارسالی کاربر |
