@@ -1,107 +1,76 @@
-# دانشنامه و اطلس زیست‌شناسی موجودات میم — نسخه پنجم
+# دانشنامه عالم الرحمة — ویرایش ششم
 
 ## Meme Creature Atlas — عالم الرحمة الكونية
 
-اطلس علمی‌تخیلی و پژوهش‌محور موجودات میم، با **تصاویر واقعی از آثار سازنده**، تفکیک کامل منابع رسمی، لایه هواداری و فرضیه‌های زیست‌شناختی ساخته این دانشنامه. موجودات گویی گونه‌های زنده بررسی می‌شوند، اما **زیست‌شناسی آن تخیلی است و واقعیت بیرونی ادعا نمی‌شود**.
+اطلس جانورشناسی موجودات میم: **۵۰ گونه** با پرونده کامل (رده‌بندی، کالبدشناسی، فیزیولوژی، ژنتیک، تولیدمثل، رفتار، بوم‌شناسی، تکامل، بیوگرافی و توانایی‌سنج)، درخت تبارزایی، شبکه غذایی، نقشه عالم الرحمة، گاه‌شمار، کلید شناسایی میدانی، داشبورد آماری و **۶۴ داستان** «دفتر حلاق الرحمة».
 
-> **سطوح اعتبار:** [مستند] = در منبع اولیه/اثر سازنده دیده شده · [هواداری/غیررسمی] = ویکی، معجم، بازی فن‌ساخته، بازروایت یا پارودی هوش مصنوعی · [فرضیه دانشنامه] = مدل زیست‌شناختی ساخته‌شده برای این اطلس و **واقعیت بیرونی نیست**.
+**نسخه وب:** https://sadult.github.io/meme-creature-atlas/
 
-## نسخه پنجم چه تازه‌ای دارد؟
+> این دانشنامه اثری طنز و علمی‌تخیلی است؛ زیست‌شناسی موجودات ساخته ذهن دانشنامه است. منشأ تصاویر در [assets/IMAGE-PROVENANCE.md](assets/IMAGE-PROVENANCE.md) ثبت شده و حقوق تصاویر متعلق به سازندگان اصلی است.
 
-- **۴۰ داستان اساطیری و طنز** در [stories/](stories/README.md) — «دفتر حلاق الرحمة»: جنگ‌ها، اتحادها، خیانت‌ها، آشتی‌ها، خاستگاه‌ها و ضیافت‌های موجودات، هر داستان ۶۰۰ تا ۱۲۰۰ کلمه با تصاویر واقعی و پوشش هر ۵۰ موجود. هر داستان با برچسب **[داستان دانشنامه — اسطوره‌پردازی طنز]** و بخش «بذر مستند» جدا می‌کند چه چیزی در منابع ثبت شده و چه چیزی ساختهٔ داستان است؛ هیچ رویداد داستانی کانن رسمی عالم الرحمة نیست.
-- نسخهٔ وب با بخش داستان‌ها (جست‌وجو، فیلتر گونه و خواندن کامل هر داستان) و پاورپوینت با اسلایدهای داستان گسترش یافت؛ دادهٔ داستان‌ها در `data/stories.csv`.
+## ویرایش ششم چه تازه‌ای دارد؟
 
-## نسخه سوم چه تازه‌ای دارد؟
+- پرونده هر گونه از نو و به‌طور کامل نوشته شد؛ هر پرونده حدود ۸۵۰ تا ۱۱۰۰ واژه اطلاعات جانورشناختی درون‌جهانی دارد.
+- سایت از نو طراحی شد: جست‌وجو و فیلتر رده/رژیم، پرونده تعاملی با زبانه‌های تخصصی و رادار توانایی، مقایسه دو گونه، حالت روشن/تیره.
+- بخش‌های تازه: رده‌بندی، درخت تبارزایی، شبکه غذایی، نقشه جهان، گاه‌شمار، داشبورد آماری، کلید شناسایی، واژه‌نامه و فهرست کسری عکس‌ها.
+- ۲۴ داستان تازه به دفتر حلاق الرحمة افزوده شد؛ مجموع ۶۴ داستان.
+- داده‌ها: `data/creatures-expanded.json` و `data/stories-full.json`.
 
-- **50 موجود** (نسخه اول: ۱۳) — همه مبارزان بطولة الرحمة الكونية، شخصیت‌های فصل‌های انمي الرحمة، بازی‌ها و فهرست عصابة أصلية.
-- **43 تصویر واقعی** از آثار A9YLE با ذکر منبع، به‌علاوه ۲ فریم پارودی AI هواداری (بابا زليق، الزلاليقة) و ۱ فریم مبهم (الدكش) با برچسب صریح؛ برای 4 موجود (الزربوطان، الهصلاص، أبو الزول، الأبخنوس) پس از جاروی کامل کاتالوگ سازنده همچنان تصویر واقعی یافت نشد و لوح شفاف «تصویر واقعی یافت نشد» آمده است.
-- پرونده مفصل هر موجود: سابقه نبرد، خط زمانی حضور، توانایی‌های مستند در برابر هواداری، ریخت‌شناسی از تصویر واقعی و زیست‌شناسی فرضی کامل.
-- داده‌های گسترش‌یافته: `data/creatures.csv`، `data/taxonomy.json`، `data/battles.csv`، `data/appearances.csv`.
-- پاورپوینت گسترش‌یافته در `presentation/meme-creature-atlas.pptx`.
+## فهرست گونه‌ها
 
-![تیم الرحمة](assets/real-team-rahma.jpg)
-
-*فریم واقعی از ویدیوی فريق الرحمة (A9YLE)؛ حقوق تصویر متعلق به سازنده اصلی است.*
-
-## فهرست موجودات
-
-| # | نام | نام علمی فرضی | وضعیت شاهد | تصویر |
+| # | نام | نام علمی | رده | تصویر |
 |---|---|---|---|---|
-| 1 | [العاعاعوط](creatures/al-aaaut.md) | *Aaautus infernalis* | [مستند] | تصویر واقعی ✅ |
-| 2 | [الحافوزليق](creatures/al-hafoozliq.md) | *Hafuzliqus viridis* | [مستند] | تصویر واقعی ✅ |
-| 3 | [السكرتح](creatures/al-sakartah.md) | *Sakartahus patriarchalis* | [مستند: فقط نام] | تصویر واقعی ✅ |
-| 4 | [الشمقمق](creatures/al-shamqamq.md) | *Shamqmaqus delphinicephalus* | [مستند + لور هواداری] | تصویر واقعی ✅ |
-| 5 | [الجعبوق](creatures/al-jaabouq.md) | *Jabouqus marsupialis* | [هواداری کم‌شاهد] | تصویر واقعی ✅ |
-| 6 | [الزربوطان](creatures/al-zarboutan.md) | *Zarboutanus rotator* | [صورت دقیق بی‌شاهد؛ شاهد: الزريوطان هواداری] | تصویر واقعی یافت نشد |
-| 7 | [الهصلاص](creatures/al-haslas.md) | *Haslasus vitreus* | [صورت دقیق بی‌شاهد؛ شاهد: الهلاص هواداری] | تصویر واقعی یافت نشد |
-| 8 | [الحنكليس](creatures/al-hankalis.md) | *Hankalisus barbatus* | [مستند] | تصویر واقعی ✅ |
-| 9 | [الدكش](creatures/al-daksh.md) | *Dakshus robustus* | [هواداری/پارودی AI تک‌شاهد] | تصویر واقعی یافت نشد |
-| 10 | [بابا زليق](creatures/baba-zaliq.md) | *Babazliqus ancestralis* | [هواداری/پارودی AI تک‌شاهد] | تصویر واقعی یافت نشد |
-| 11 | [حمبوله](creatures/hamboula.md) | *Hambolus togatus* | [مستند + میم عمومی پیشین] | تصویر واقعی ✅ |
-| 12 | [السبعاتون](creatures/al-sabaatoun.md) | *Sabaatunus septemmembris* | [مستند تک‌شاهد: فقط نام] | تصویر واقعی ✅ |
-| 13 | [السنفور القط](creatures/al-sanfour-al-qit.md) | *Sanfourus caeruleus* | [مستند + میم جهانی پیشین] | تصویر واقعی ✅ |
-| 14 | [أبو حسيبة](creatures/abu-hasiba.md) | *Felis hasibensis (نام علمی ابداعی اطلس)* | [مستند] جنگندهٔ بطولة الرحمة الكونية و از گربه‌های کت‌وشلواری فرهنگ میم عربی؛ حضورش در آثار A9YLE مستند است، اما خلق نخستینش به او نسبت داده نمی‌شود. | تصویر واقعی ✅ |
-| 15 | [عانتيل](creatures/antil.md) | *Pepeus antilis (نام علمی ابداعی اطلس)* | [مستند، تک‌شاهد] فقط نام و رویارویی‌اش در بطولة ثبت شده؛ ریخت او از قاب‌های ویدیوی بطولة خوانده می‌شود و لور متنی مستقلی برایش بازیابی نشده است. | تصویر واقعی ✅ |
-| 16 | [عباس دي واترسون](creatures/abbas-di-watterson.md) | *Wattersonus abbasensis (نام علمی ابداعی اطلس)* | [مستند] از محبوب‌ترین جنگنده‌های بطولة و شخصیتی وارداتی: نسخهٔ میم عربیِ ريتشارد واترسون از «دنیای شگفت‌انگیز گامبال» که در عالم الرحمة هویت و قدرت‌های تازه گرفته است. | تصویر واقعی ✅ |
-| 17 | [علي المرياني](creatures/ali-al-miryani.md) | *Caput miryanensis (نام علمی ابداعی اطلس)* | [مستند، تک‌شاهد] فقط نام و رویارویی‌اش در بطولة ثبت شده؛ نباید به هیچ فرد واقعی هم‌نامی نسبت داده شود، چون شاهدی برای چنین پیوندی نیست. | تصویر واقعی ✅ |
-| 18 | [الكريستيانوزليق](creatures/al-cristiano-zliq.md) | *Cristiano zliqensis (نام علمی ابداعی اطلس)* | [مستند] شخصیت کراس‌اور وارداتی: کریستیانو رونالدو با پسوند مولد «-زليق» که نسخهٔ جنگندهٔ او را در عالم الرحمة می‌سازد؛ لور مستقل فراتر از بطولة بازیابی نشده است. | تصویر واقعی ✅ |
-| 19 | [الأرنب المغرز](creatures/al-arnab-al-mughraz.md) | *Lepus mughrazensis (نام علمی ابداعی اطلس)* | [مستند] جنگندهٔ بطولة و نامی که بیرون از آثار A9YLE هم در میم عربی «نمایش حیوانات عجیب» گردش دارد؛ جهت وام‌گیری نام قطعی نیست. | تصویر واقعی ✅ |
-| 20 | [البوزكلون](creatures/al-bouzakloun.md) | *Capsulus buzklunensis (نام علمی ابداعی اطلس)* | [مستند، تک‌شاهد] فقط نام و رویارویی‌اش در بطولة ثبت شده؛ هیچ لور متنی برایش بازیابی نشده و زیست‌شناسی این مدخل کاملاً فرضیهٔ دانشنامه است. | تصویر واقعی ✅ |
-| 21 | [الميسيزليق](creatures/al-messi-zliq.md) | *Messi zliqensis (نام علمی ابداعی اطلس)* | [مستند] شخصیت کراس‌اور وارداتی: لیونل مسی با پسوند «-زليق»؛ نسخهٔ جنگندهٔ او در بطولة است و لور مستقل دیگری بازیابی نشده است. | تصویر واقعی ✅ |
-| 22 | [الموسيقار](creatures/al-mousiqar.md) | *Musica rattensis (نام علمی ابداعی اطلس)* | [مستند، تک‌شاهد] فقط نام و رویارویی‌اش در بطولة ثبت شده؛ «الموسيقار» لقب عمومی است و پیوندش با فرد یا میم مشخصی ثابت نشده است. | تصویر واقعی ✅ |
-| 23 | [حلاق الرحمة](creatures/hallaq-al-rahma.md) | *Tonsor rahmatensis (نام علمی ابداعی اطلس)* | [مستند] استاد و مرشد نسل جنگنده‌ها در لور A9YLE و خودش شرکت‌کنندهٔ بطولة؛ پیوندش با آرایشگر GTA شاهد مستقیمی ندارد و قطعی نوشته نمی‌شود. | تصویر واقعی ✅ |
-| 24 | [نيمارزليق](creatures/neymar-zliq.md) | *Neymar zliqensis (نام علمی ابداعی اطلس)* | [مستند] شخصیت کراس‌اور وارداتی: نیمار با پسوند «-زليق» و از معدود فوتبالیست‌های زلیقی که نبرد کامل و فرم دومش در ریل سازنده دیده می‌شود. | تصویر واقعی ✅ |
-| 25 | [القطليس](creatures/al-qatlis.md) | *Petrafelis qatlisensis (نام علمی ابداعی اطلس)* | [مستند] جنگندهٔ بطولة با نام گربه‌سان‌نما؛ ریختش از قاب‌های بطولة خوانده می‌شود و لور متنی مستقلی برایش بازیابی نشده است. | تصویر واقعی ✅ |
-| 26 | [الولوال](creatures/al-walwal.md) | *Elongatus walwalensis (نام علمی ابداعی اطلس)* | [مستند] از موجودات درون‌جهانی و شوک‌آور عالم الرحمة با چند نبرد ثبت‌شده؛ در این اطلس با توصیف خنثی و علمی معرفی می‌شود. | تصویر واقعی ✅ |
-| 27 | [البنزيموزليق](creatures/al-benzima-zliq.md) | *Benzema zliqensis (نام علمی ابداعی اطلس)* | [مستند] شخصیت کراس‌اور وارداتی: کریم بنزما با پسوند «-زليق»؛ صورت شاهددار نام با «ز» است و ریخت او میان فرم انسانی و شیر سفید دگرگون می‌شود. | تصویر واقعی ✅ |
-| 28 | [تومزليق](creatures/tom-zliq.md) | *Tomus zliqensis (نام علمی ابداعی اطلس)* | [مستند] شخصیت کراس‌اور وارداتی: تام از «تام و جری» با پسوند «-زليق» در فرم عضلانی انیمه‌ای؛ حقوق شخصیت اصلی جدا است و تصویر اطلس باید دگرگون باشد. | تصویر واقعی ✅ |
-| 29 | [الجمل أبو رأسين](creatures/al-jamal-abu-rasain.md) | *Camelus bicephalus (نام علمی ابداعی اطلس)* | [مستند] جنگندهٔ بطولة و میم حیوان عجیب عربی که بیرون از آثار A9YLE هم گردش دارد؛ ریخت پایه‌اش از خود نام روشن است. | تصویر واقعی ✅ |
-| 30 | [راموسزليق](creatures/ramos-zliq.md) | *Ramos zliqensis (نام علمی ابداعی اطلس)* | [مستند، تک‌شاهد] شخصیت کراس‌اور وارداتی: سرخیو راموس با پسوند «-زليق»؛ فقط رویارویی بطولة‌اش ثبت شده و لور مستقلی بازیابی نشده است. | تصویر واقعی ✅ |
-| 31 | [برايم فهد](creatures/prime-fahd.md) | *Fahdus primus* | [مستند؛ فرد واقعی وارداتی] | تصویر واقعی ✅ |
-| 32 | [العصفور اندبندن](creatures/al-asfour-andabdan.md) | *Passer independens* | [مستند: نام و رویارویی؛ ریخت از تصویر مرجع اطلس] | تصویر واقعی ✅ |
-| 33 | [بيبيزليق](creatures/baby-zliq.md) | *Babyzliqus albikit* | [مستند: نام و رویارویی؛ هویت نامطمئن] | تصویر واقعی ✅ |
-| 34 | [هيروبراين ظلام](creatures/herobrine-zalam.md) | *Herobrinus tenebrarum* | [مستند؛ شخصیت وارداتی ماینکرفت] | تصویر واقعی ✅ |
-| 35 | [سبيد الرحمة](creatures/speed-al-rahma.md) | *Speedus rahmae* | [مستند: نام و رویارویی؛ هویت حدسی] | تصویر واقعی ✅ |
-| 36 | [الحانكتور](creatures/al-hanktour.md) | *Hanktorus viridipugnus* | [مستند: نام و رویارویی؛ ریخت از تصویر مرجع اطلس] | تصویر واقعی ✅ |
-| 37 | [أبو شوقي](creatures/abu-shawqi.md) | *Abushawqius leonibubo* | [مستند؛ ریخت ناپایدار میان ریل‌ها] | تصویر واقعی ✅ |
-| 38 | [بندر الرحمة](creatures/bandar-al-rahma.md) | *Bandarus auditus* | [مستند تصویری در اطلس؛ بی‌شاهد متنی در یادداشت‌های پژوهش] | تصویر واقعی ✅ |
-| 39 | [الديموغرافي](creatures/al-demographic.md) | *Demographicus sclopetarius* | [مستند؛ املای نام ناپایدار] | تصویر واقعی ✅ |
-| 40 | [ريكاردو ميلوس](creatures/ricardo-milos.md) | *Ricardus violinensis* | [مستند تصویری در اطلس؛ بی‌شاهد متنی در یادداشت‌های پژوهش] | تصویر واقعی ✅ |
-| 41 | [فلوبا](creatures/floppa.md) | *Floppa caracalis* | [مستند در حد اعلام نبرد؛ میم عمومی وارداتی] | تصویر واقعی ✅ |
-| 42 | [كيف جيت المحبة](creatures/kaif-jit-al-mahaba.md) | *Mahabba pileata* | [مستند تصویری در اطلس؛ بی‌شاهد متنی در یادداشت‌های پژوهش] | تصویر واقعی ✅ |
-| 43 | [زيزوار](creatures/zizwar.md) | *Zizwarus puerilis* | [مستند تصویری در اطلس؛ هویت نامشخص] | تصویر واقعی ✅ |
-| 44 | [ستيفزليق](creatures/steve-zliq.md) | *Stevus zliqensis* | [مستند در ریل‌ها؛ شخصیت وارداتی ماینکرفت] | تصویر واقعی یافت نشد |
-| 45 | [زعفور العظيم](creatures/zaafour-al-azim.md) | *Zaafourus magnus* | [گزارش پژوهش از ریل؛ بی‌تصویر در اطلس] | تصویر واقعی یافت نشد |
-| 46 | [لاري](creatures/larry.md) | *Larryus malignus* | [مستند در حد کلیدواژه و کامنت؛ بی‌تصویر در اطلس] | تصویر واقعی یافت نشد |
-| 47 | [أبو الزول](creatures/abu-al-zoul.md) | *Abuzulus vagus [نام علمی فرضی دانشنامه]* | [هواداری، تک‌شاهد] أبو الزول فقط نامش در فهرست «عصابة أصلية» معجم هواداری Mo3jam آمده و هیچ توصیفی ندارد؛ در آثار بازیابی‌شدهٔ A9YLE دیده نشده است. | تصویر واقعی یافت نشد |
-| 48 | [الأبخنوس](creatures/al-abkhanous.md) | *Abkhnusus ignotus [نام علمی فرضی دانشنامه]* | [هواداری، تک‌شاهد] الأبخنوس فقط نامش در فهرست «عصابة أصلية» معجم هواداری Mo3jam آمده است؛ هیچ توصیف، نقش یا ظاهری در منابع بازیابی‌شده ندارد و در آثار A9YLE دیده نشده است. | تصویر واقعی یافت نشد |
-| 49 | [سبونجزليق](creatures/sponge-zliq.md) | *Spongezliqus porosus [نام علمی فرضی دانشنامه]* | [بی‌شاهد] صورت دقیق «سبونجزليق/سبونج زليق» در جستجوهای انجام‌شده هیچ نتیجهٔ مرتبطی نداد؛ نتایج فقط باب‌اسفنجی عمومی بود. تا شاهد مستقیمی (ریل، جدول تورنمنت یا بازی) پیدا نشود، این مدخل گمانه است، نه شخصیت مستند عالم الرحمة. | تصویر واقعی یافت نشد |
-| 50 | [الزلاليقة](creatures/al-zalaliqa.md) | *Zalaliqae tribales [نام علمی فرضی دانشنامه؛ مدخل گروهی]* | [هواداری/پارودی هوش مصنوعی، تک‌شاهد؛ مدخل گروهی] الزلاليقة قبیله‌ای است که فقط در ریل پارودی «پشت دیوار یخی» (۲۰۲۵-۰۵-۱۹) نام برده می‌شود؛ در آثار بازیابی‌شدهٔ A9YLE شاهدی ندارد و این مدخل، مدخل یک گروه است نه یک فرد. | تصویر واقعی یافت نشد |
+| 1 | [العاعاعوط](creatures/al-aaaut.md) | *Aaautus infernalis* | Daemonotheria (دیوزیان) | تصویر دارد |
+| 2 | [الحافوزليق](creatures/al-hafoozliq.md) | *Hafuzliqus viridis* | Zliqiformes (زلیق‌سانان) | تصویر دارد |
+| 3 | [السكرتح](creatures/al-sakartah.md) | *Sakartahus patriarchalis* | Daemonotheria (دیوزیان) | تصویر دارد |
+| 4 | [الشمقمق](creatures/al-shamqamq.md) | *Shamqmaqus delphinicephalus* | Aquimorpha (آبزی‌ریختان) | تصویر دارد |
+| 5 | [الجعبوق](creatures/al-jaabouq.md) | *Jabouqus marsupialis* | Anthropomorpha (انسان‌ریختان) | تصویر دارد |
+| 6 | [الزربوطان](creatures/al-zarboutan.md) | *Zarboutanus rotator* | Rotundotheria (گردتنان) | تصویر ثبت نشده |
+| 7 | [الهصلاص](creatures/al-haslas.md) | *Haslasus vitreus* | Aquimorpha (آبزی‌ریختان) | تصویر ثبت نشده |
+| 8 | [الحنكليس](creatures/al-hankalis.md) | *Hankalisus barbatus* | Aquimorpha (آبزی‌ریختان) | تصویر دارد |
+| 9 | [الدكش](creatures/al-daksh.md) | *Dakshus robustus* | Gobliniformes (گابلین‌سانان) | تصویر دارد |
+| 10 | [بابا زليق](creatures/baba-zaliq.md) | *Babazliqus ancestralis* | Zliqiformes (زلیق‌سانان) | تصویر دارد |
+| 11 | [حمبوله](creatures/hamboula.md) | *Hambolus togatus* | گردتنان (Rotundotheria) | تصویر دارد |
+| 12 | [السبعاتون](creatures/al-sabaatoun.md) | *Sabaatunus septemmembris* | گربه‌سانان رحمین (Rahmafelia) | تصویر دارد |
+| 13 | [السنفور القط](creatures/al-sanfour-al-qit.md) | *Sanfourus caeruleus* | گردتنان (Rotundotheria) | تصویر دارد |
+| 14 | [أبو حسيبة](creatures/abu-hasiba.md) | *Felis hasibensis* | گردتنان (Rotundotheria) | تصویر دارد |
+| 15 | [عانتيل](creatures/antil.md) | *Pepeus antilis* | آبزی‌ریختان (Aquimorpha) | تصویر دارد |
+| 16 | [عباس دي واترسون](creatures/abbas-di-watterson.md) | *Wattersonus abbasensis* | گردتنان (Rotundotheria) | تصویر دارد |
+| 17 | [علي المرياني](creatures/ali-al-miryani.md) | *Caput miryanensis* | انسان‌ریختان (Anthropomorpha) | تصویر دارد |
+| 18 | [الكريستيانوزليق](creatures/al-cristiano-zliq.md) | *Cristiano zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 19 | [الأرنب المغرز](creatures/al-arnab-al-mughraz.md) | *Lepus mughrazensis* | گردتنان (Rotundotheria) | تصویر دارد |
+| 20 | [البوزكلون](creatures/al-bouzakloun.md) | *Capsulus buzklunensis* | آبزی‌ریختان (Aquimorpha) | تصویر دارد |
+| 21 | [الميسيزليق](creatures/al-messi-zliq.md) | *Messi zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 22 | [الموسيقار](creatures/al-mousiqar.md) | *Musica rattensis* | گابلین‌سانان (Gobliniformes) | تصویر دارد |
+| 23 | [حلاق الرحمة](creatures/hallaq-al-rahma.md) | *Tonsor rahmatensis* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 24 | [نيمارزليق](creatures/neymar-zliq.md) | *Neymar zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 25 | [القطليس](creatures/al-qatlis.md) | *Petrafelis qatlisensis* | دیوزیان (Daemonotheria) | تصویر دارد |
+| 26 | [الولوال](creatures/al-walwal.md) | *Elongatus walwalensis* | دیوزیان (Daemonotheria) | تصویر دارد |
+| 27 | [البنزيموزليق](creatures/al-benzima-zliq.md) | *Benzema zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 28 | [تومزليق](creatures/tom-zliq.md) | *Tomus zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 29 | [الجمل أبو رأسين](creatures/al-jamal-abu-rasain.md) | *Camelus bicephalus* | چهارپایان رحمین (Rahmaquadrupeda) | تصویر دارد |
+| 30 | [راموسزليق](creatures/ramos-zliq.md) | *Ramos zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 31 | [برايم فهد](creatures/prime-fahd.md) | *Fahdus primus* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 32 | [العصفور اندبندن](creatures/al-asfour-andabdan.md) | *Passer independens* | پرندگان رحمین (Rahmaaves) | تصویر دارد |
+| 33 | [بيبيزليق](creatures/baby-zliq.md) | *Babyzliqus albikit* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 34 | [هيروبراين ظلام](creatures/herobrine-zalam.md) | *Herobrinus tenebrarum* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 35 | [سبيد الرحمة](creatures/speed-al-rahma.md) | *Speedus rahmae* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 36 | [الحانكتور](creatures/al-hanktour.md) | *Hanktorus viridipugnus* | آبزی‌ریختان (Aquimorpha) | تصویر دارد |
+| 37 | [أبو شوقي](creatures/abu-shawqi.md) | *Abushawqius leonibubo* | پرندگان رحمین (Rahmaaves) | تصویر دارد |
+| 38 | [بندر الرحمة](creatures/bandar-al-rahma.md) | *Bandarus auditus* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 39 | [الديموغرافي](creatures/al-demographic.md) | *Demographicus sclopetarius* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 40 | [ريكاردو ميلوس](creatures/ricardo-milos.md) | *Ricardus violinensis* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 41 | [فلوبا](creatures/floppa.md) | *Floppa caracalis* | پستاندارسانان (Mammalimorpha) | تصویر دارد |
+| 42 | [كيف جيت المحبة](creatures/kaif-jit-al-mahaba.md) | *Mahabba pileata* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 43 | [زيزوار](creatures/zizwar.md) | *Zizwarus puerilis* | انسان‌ریختان (Hominimorpha) | تصویر دارد |
+| 44 | [ستيفزليق](creatures/steve-zliq.md) | *Stevus zliqensis* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 45 | [زعفور العظيم](creatures/zaafour-al-azim.md) | *Zaafourus magnus* | دیوزیان (Daemonotheria) | تصویر دارد |
+| 46 | [لاري](creatures/larry.md) | *Larryus malignus* | پستاندارسانان (Mammalimorpha) | تصویر دارد |
+| 47 | [أبو الزول](creatures/abu-al-zoul.md) | *Abuzulus vagus* | انسان‌ریختان (Hominimorpha) | تصویر ثبت نشده |
+| 48 | [الأبخنوس](creatures/al-abkhanous.md) | *Abkhnusus ignotus* | گردتنان (Rotundotheria) | تصویر ثبت نشده |
+| 49 | [سبونجزليق](creatures/sponge-zliq.md) | *Spongezliqus porosus* | زلیق‌سانان (Zliqiformes) | تصویر دارد |
+| 50 | [الزلاليقة](creatures/al-zalaliqa.md) | *Zalaliqae tribales* | گابلین‌سانان (Gobliniformes) | تصویر دارد |
 
-## بخش‌های دانشنامه
+## کسری عکس‌ها
 
-- [روش‌شناسی و سطوح اعتبار](docs/methodology.md)
-- [جهان، سازنده و خط زمانی آثار](docs/world-and-timeline.md)
-- [بطولة الرحمة الكونية: جدول کامل و نتایج](docs/tournament.md)
-- [رده‌بندی رسمی و روایی](docs/official-classification.md)
-- [رده‌بندی غیررسمی زیست‌شناختی](docs/biological-taxonomy.md)
-- [درخت فیلوژنتیک فرضی](docs/phylogeny.md)
-- [بوم‌شناسی و شبکه غذایی](docs/ecology.md)
-- [لایه هواداری، میم و کراس‌اور](docs/fan-and-meme-layer.md)
-- [جداول مقایسه‌ای](docs/comparative-tables.md)
-- [واژه‌نامه](docs/glossary.md)
-- [منابع](docs/sources.md)
-- داده‌ها: [data/creatures.csv](data/creatures.csv)، [data/taxonomy.json](data/taxonomy.json)، [data/battles.csv](data/battles.csv)، [data/appearances.csv](data/appearances.csv)
-- منشأ و حقوق تصاویر: [assets/IMAGE-PROVENANCE.md](assets/IMAGE-PROVENANCE.md)
-
-## نکته شاهد نام‌ها
-
-صورت‌های «الزربوطان» و «الهصلاص» در منابع یافت‌شده شاهد ندارند؛ صورت‌های شاهددار هواداری «الزريوطان» و «الهلاص»‌اند. «الدوش» نیز بی‌شاهد و «الدكش» تک‌شاهد پارودی هوش مصنوعی است. «سبونجزليق» صورت دقیق بی‌شاهد دارد.
-
-## ارجاع پیشنهادی
-
-Shahidi, M. (2026). *Meme Creature Atlas: دانشنامه و اطلس زیست‌شناسی موجودات میم*. GitHub repository `sadult/meme-creature-atlas`. Research date: 2026-12-30.
-
-## مجوز
-
-متن دانشنامه: CC BY 4.0. **تصاویر واقعی و فن‌آرت‌ها تحت این مجوز نیستند**؛ حقوقشان متعلق به سازندگان اصلی (A9YLE و دیگران) است و اینجا فقط برای شناسایی و پژوهش دانشنامه‌ای با ذکر منبع آمده‌اند. جزئیات در [LICENSE-NOTE.md](LICENSE-NOTE.md).
+چهار گونه هنوز تصویر ثبت‌شده ندارند: الزربوطان، الهصلاص، أبو الزول و الأبخنوس. انجمن برای یافتن تصویرشان جایزه تعیین کرده است.
